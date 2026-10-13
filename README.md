@@ -1,5 +1,5 @@
 # Hi, I’m Fern
-` She/Her `
+` She/They `
 <p>
 <details><summary>Languages Im Confident In</summary></br>
   <li>
