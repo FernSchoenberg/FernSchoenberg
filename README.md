@@ -1,5 +1,6 @@
 # Hi, I’m Fern
 ` She/They `
+`Private Pilot/Instrument Student`
 <p>
 <details><summary>Languages Im Confident In</summary></br>
   <li>
