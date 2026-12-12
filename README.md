@@ -1,5 +1,4 @@
 # Hi, I’m Fern
-` She/They `
 `Private Pilot/Instrument Student`
 
 ## PiWOS - Aviation Weather Display
